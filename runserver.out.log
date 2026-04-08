@@ -1,0 +1,8 @@
+Performing system checks...
+
+System check identified no issues (0 silenced).
+April 07, 2026 - 21:24:27
+Django version 4.2.29, using settings 'facial_attendance.settings'
+Starting development server at http://0.0.0.0:8001/
+Quit the server with CTRL-BREAK.
+
